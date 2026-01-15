@@ -1,0 +1,27 @@
+[
+  {
+    "id": "96902958-47a2-40d8-88c7-33bdb79a7010",
+    "name": "Яичница",
+    "phone": "+375447487800",
+    "email": "overmaxkssason2280@gmail.com",
+    "hallType": "VIP",
+    "movieId": "1",
+    "movieTitle": "Интерстеллар 2.0",
+    "movieRating": 9.2,
+    "date": "2026-02-15",
+    "time": "12:00",
+    "createdAt": "2026-01-15T14:52:28.472Z"
+  },
+  {
+    "id": "f2df80b7-a3c2-4056-a485-a45513e8c442",
+    "name": "ИлюхаРАЛЛО228",
+    "phone": "+375291014517",
+    "email": "epicgames279269@gmail.com",
+    "hallType": "VIP",
+    "date": "2026-12-12",
+    "time": "12:12",
+    "movieId": "madmax",
+    "movieTitle": "БЕЗУМНЫЙ МАКС: ФУРИЯ",
+    "createdAt": "2026-01-15T16:16:25.746Z"
+  }
+]
